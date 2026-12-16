@@ -22,7 +22,8 @@
 @@||githubusercontent.com^$app=obsidian.exe
 
 ! sd
-@@||raw.githubusercontent.com^$app=obsidian.exe
+@@||raw.githubusercontent.com^$app=obsidian.exe^$important,document
+@@||release-assets.githubusercontent.com^$important,document
 
 ! apis
 @@||api.github.com^$app=obsidian.exe
